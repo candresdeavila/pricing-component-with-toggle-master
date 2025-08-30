@@ -1,0 +1,22 @@
+*,
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Montserrat", sans-serif;
+    font-size: 16px;
+    min-height: 100vh;
+}
+
+/* Estilos internos */
+  input:checked + .slider {
+    background-color: #6366f1; /* Indigo-500 */
+  }
+
+  input:checked ~ .dot {
+    transform: translateX(24px);
+  }
